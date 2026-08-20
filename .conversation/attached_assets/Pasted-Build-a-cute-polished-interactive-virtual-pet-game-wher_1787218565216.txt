@@ -1,0 +1,456 @@
+Build a **cute, polished, interactive virtual-pet game** where the player takes care of an adorable penguin companion.
+
+The game should be inspired by the **classic virtual-pet experience**, but use completely original character designs, artwork, UI, animations, and gameplay.
+
+## 🎮 Platforms — VERY IMPORTANT
+
+The game must work smoothly on:
+
+* 📱 Mobile phones
+* 📱 Tablets
+* 💻 Laptops
+* 🖥️ Desktop screens
+
+Use a **responsive-first design** so the game automatically adapts to different screen sizes and aspect ratios.
+
+Do NOT simply scale the desktop version down for mobile. Create an interface that is specifically comfortable for touch devices.
+
+### Mobile
+
+Support:
+
+* Touch controls
+* Virtual joystick or directional touch controls for movement
+* Large touch-friendly buttons
+* Tap the penguin to interact
+* Swipe gestures where useful
+* No hover-dependent interactions
+* UI elements positioned so they are easy to reach
+* Prevent accidental page scrolling while playing
+
+### Tablet
+
+Support:
+
+* Touch controls
+* Responsive UI
+* Optional virtual joystick
+* Landscape and portrait orientations
+* Proper spacing for larger touch screens
+
+### Laptop/Desktop
+
+Support:
+
+* WASD movement
+* Arrow-key movement
+* Mouse interaction
+* Click-to-interact
+* Keyboard shortcuts where useful
+
+The player should be able to switch naturally between mouse/keyboard and touch controls.
+
+---
+
+# 🐧 GAME CONCEPT
+
+The player owns an adorable penguin companion living in a cozy snowy world.
+
+The penguin should feel **alive and attached to the player**.
+
+The player can:
+
+* Feed the penguin
+* Pet the penguin
+* Play with the penguin
+* Clean the penguin
+* Let the penguin sleep
+* Explore the snowy environment
+* Play mini-games
+* Customize the penguin
+* Unlock decorations and accessories
+
+The penguin should automatically follow the player's character.
+
+---
+
+# 🐧 PENGUIN DESIGN
+
+Make the penguin:
+
+* Small
+* Cute
+* Slightly chubby
+* Rounded
+* Large expressive eyes
+* Tiny wings/flippers
+* Small orange beak
+* Tiny orange feet
+* Adorable facial expressions
+* Smooth animations
+
+Give the penguin personality.
+
+### Reactions
+
+Happy:
+
+* Jump
+* Wiggle
+* Flap wings
+* Smile
+* Small hearts
+
+Hungry:
+
+* Look toward food
+* Cute hungry expression
+
+Sleepy:
+
+* Yawn
+* Slow movement
+* Drooping eyes
+
+Excited:
+
+* Jump around
+* Run toward the player
+
+Being petted:
+
+* Happy expression
+* Wiggle
+* Small heart animation
+
+---
+
+# 🚶 FOLLOW SYSTEM
+
+The penguin must follow the player smoothly.
+
+Desktop:
+
+```text
+WASD
+Arrow Keys
+```
+
+Mobile/tablet:
+
+```text
+Virtual joystick
+Touch movement controls
+```
+
+The penguin should NOT teleport to the player.
+
+Instead:
+
+* Follow behind the player
+* Maintain a comfortable distance
+* Smoothly move toward the player's previous position
+* Stop when close enough
+* Resume following when the player moves
+* Use a cute waddling animation
+* Occasionally look around when idle
+
+The penguin should remain visible on screen whenever possible.
+
+---
+
+# 🍗 FEEDING
+
+Create an interactive feeding system.
+
+Food options:
+
+* Fish
+* Berries
+* Snacks
+* Ice treats
+
+When the player chooses food:
+
+1. Food appears near the player.
+2. Penguin notices it.
+3. Penguin approaches.
+4. Penguin eats.
+5. Eating animation plays.
+6. Hunger increases.
+7. Happiness increases.
+8. Cute reaction appears.
+
+---
+
+# ❤️ PET INTERACTION
+
+Allow the player to:
+
+**Tap/click the penguin.**
+
+The penguin should react with:
+
+* Jump
+* Wiggle
+* Flap
+* Happy face
+* Small heart animation
+* Cute sound
+
+Make the interaction responsive on touch screens.
+
+---
+
+# 📊 PET STATUS
+
+Display:
+
+❤️ Happiness
+🍗 Hunger
+⚡ Energy
+🧼 Cleanliness
+
+The status panel should automatically adapt to screen size.
+
+### Desktop
+
+Use a compact HUD.
+
+### Mobile
+
+Use a simplified HUD that doesn't cover the gameplay.
+
+Allow the player to collapse/expand the status panel.
+
+---
+
+# ❄️ WORLD
+
+Create a cozy snowy environment containing:
+
+* Snow-covered ground
+* Igloos
+* Ice blocks
+* Snow piles
+* Snowy trees
+* Small decorations
+* Falling snow
+* Interactive objects
+
+The environment should feel like a **small magical winter playground**.
+
+---
+
+# 🎮 MINI-GAMES
+
+Include simple mini-games.
+
+### Snowball Catch
+
+The player throws snowballs and the penguin catches them.
+
+### Fish Catch
+
+Fish appear and the player helps the penguin collect them.
+
+### Penguin Chase
+
+The penguin follows the player while collecting items.
+
+Make mini-games playable with:
+
+**Keyboard + mouse on desktop**
+
+and
+
+**Touch controls on mobile/tablet.**
+
+---
+
+# 🎩 CUSTOMIZATION
+
+Allow players to customize their penguin.
+
+Unlock:
+
+* Hats
+* Scarves
+* Glasses
+* Accessories
+* Different colors/patterns
+* Snow decorations
+
+The customization menu must work properly on mobile and desktop.
+
+---
+
+# 🖥️ RESPONSIVE UI
+
+Create separate responsive layouts where necessary.
+
+### Desktop
+
+Use:
+
+* Larger HUD
+* More visible controls
+* Keyboard instructions
+* Side panels
+
+### Tablet
+
+Use:
+
+* Medium-sized controls
+* Touch-friendly buttons
+* Responsive HUD
+
+### Mobile
+
+Use:
+
+* Large buttons
+* Bottom navigation
+* Virtual joystick
+* Minimal HUD
+* Touch-friendly menus
+* No tiny text
+* No overlapping controls
+
+Never allow UI elements to overlap important gameplay elements.
+
+---
+
+# 📱 ORIENTATION
+
+Support:
+
+**Mobile**
+
+* Portrait
+* Landscape
+
+**Tablet**
+
+* Portrait
+* Landscape
+
+**Laptop/Desktop**
+
+* Landscape
+
+If portrait mode becomes too cramped, display a friendly message suggesting landscape mode instead of breaking the game.
+
+---
+
+# ⚡ PERFORMANCE
+
+Optimize the game for lower-powered mobile devices.
+
+Requirements:
+
+* Fast loading
+* Smooth animations
+* Efficient rendering
+* Avoid unnecessary heavy effects
+* Optimize images/assets
+* Avoid excessive particles
+* Maintain smooth gameplay on mobile
+
+The game should feel responsive even on an average phone.
+
+---
+
+# 💾 SAVE PROGRESS
+
+Save the player's progress locally.
+
+Save:
+
+* Penguin name
+* Penguin happiness
+* Hunger
+* Energy
+* Cleanliness
+* Coins
+* Unlocked accessories
+* World progress
+
+Use local storage or an appropriate lightweight browser storage solution.
+
+The player should be able to close the game and return later without losing progress.
+
+---
+
+# 🎨 VISUAL STYLE
+
+Use a:
+
+**Cute + Cozy + Modern Cartoon**
+
+style.
+
+Use:
+
+* Rounded shapes
+* Soft shadows
+* Pastel winter colors
+* Smooth animations
+* Friendly UI
+* Expressive character
+* Cozy lighting
+* Snow particles
+
+The penguin should be the main visual focus.
+
+---
+
+# 🔊 SOUND
+
+Add optional:
+
+* Penguin chirps
+* Happy sounds
+* Eating sounds
+* Snow footsteps
+* Button sounds
+* Soft winter ambience
+
+Include:
+
+🔊 Sound On/Off
+
+The game should work perfectly even with sound disabled.
+
+---
+
+# ⭐ MOST IMPORTANT REQUIREMENT
+
+This must be a **real playable game**, not a portfolio webpage pretending to be a game.
+
+Every major button should work.
+
+The penguin should actually move.
+
+The player should actually be able to move.
+
+The penguin should actually follow the player.
+
+Feeding should actually change hunger.
+
+Playing should actually change happiness.
+
+Energy and cleanliness should actually change.
+
+Progress should actually save.
+
+The game must be responsive and playable on:
+
+**📱 Mobile + 📱 Tablet + 💻 Laptop + 🖥️ Desktop**
+
+Prioritize **gameplay, responsiveness, smooth controls, and the emotional connection between the player and their penguin**.
+
+The final feeling should be:
+
+> **"This is my little penguin, and I want to take care of it."**

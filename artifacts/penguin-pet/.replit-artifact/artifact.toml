@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Cozy Penguin Pet"
+description = "A responsive virtual-pet game where players care for, play with, and explore a snowy world with an adorable penguin companion. Supports touch and keyboard controls with locally saved progress."
+version = "1.0.0"
+id = "artifacts/penguin-pet"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18340
+
+[services.development]
+run = "pnpm --filter @workspace/penguin-pet run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/penguin-pet", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/penguin-pet/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18340"
+BASE_PATH = "/"
